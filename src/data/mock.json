@@ -1,0 +1,53 @@
+{
+  "rutas": [
+    {
+      "id": "cat-01",
+      "nombre": "Catamarán Lago — Tour panorámico",
+      "descripcion": "Navega por el lago y disfruta de las vistas a las montañas desde la cubierta del catamarán.",
+      "duracion": "2 horas",
+      "precio": 25000,
+      "horarios": [
+        "10:00",
+        "13:00",
+        "16:00"
+      ],
+      "cuposPorHorario": 20,
+      "fotos": [
+        {
+          "src": "https://images.unsplash.com/photo-1789587870794-14d7c7752d00",
+          "alt": "Catamarán de vela blanca frente a una montaña"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1690616406721-74a6c137e83e",
+          "alt": "Velero en un lago con montañas al fondo"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1786813449364-7e94943263f8",
+          "alt": "Embarcaciones en un lago con montañas en el horizonte"
+        }
+      ]
+    },
+    {
+      "id": "lan-01",
+      "nombre": "Lancha — Paseo por la bahía",
+      "descripcion": "Recorre la bahía en lancha y contempla su costa desde el agua.",
+      "duracion": "1 hora",
+      "precio": 15000,
+      "horarios": [
+        "11:00",
+        "15:00"
+      ],
+      "cuposPorHorario": 12,
+      "fotos": [
+        {
+          "src": "https://images.unsplash.com/photo-1639676377170-8a0554bd4145",
+          "alt": "Lancha rápida dejando una estela sobre el mar"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1787945832910-d7d70f4485c9",
+          "alt": "Vista aérea de una bahía con embarcaciones y playa"
+        }
+      ]
+    }
+  ]
+}

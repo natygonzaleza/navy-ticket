@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #12305A;
+  --color-secondary: #FFC928;
+  --color-background: #F5F8FC;
+  --color-text: #14243A;
+
+  --color-placeholder-bg: #E5E7EB;
+  --color-placeholder-icon: #9CA3AF;
+
+  --font-heading: 'Nunito Sans', sans-serif;
+  --font-body: 'Nunito Sans', sans-serif;
+
+  --radius-card: 12px;
+  --radius-button: 24px;
+  --spacing-unit: 8px;
+  --max-content-width: 1000px;
+}
